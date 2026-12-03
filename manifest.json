@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "E-Rechnung Viewer: XRechnung & ZUGFeRD öffnen",
+  "short_name": "E-Rechnung Viewer",
+  "version": "0.1.0",
+  "description": "XRechnung und ZUGFeRD lesbar anzeigen und Pflichtangaben prüfen. Alles lokal im Browser, keine Datei wird hochgeladen.",
+  "default_locale": "de",
+  "homepage_url": "https://looksgoods.de/e-rechnung-viewer/",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": { "default_title": "E-Rechnung öffnen", "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" } },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["storage"],
+  "content_scripts": [{
+    "matches": ["file:///*"],
+    "include_globs": ["*.xml", "*.XML"],
+    "js": ["erkennen.js"],
+    "run_at": "document_idle"
+  }]
+}

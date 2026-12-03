@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Rechnung Viewer</title>
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="nicht-drucken">
+    <h1>E-Rechnung öffnen</h1>
+    <p class="klein">XRechnung (XML) oder ZUGFeRD-/Factur-X-PDF hineinziehen. Die Datei wird nur in diesem Browser gelesen und nirgendwohin gesendet.</p>
+    <label class="drop" id="er-drop">
+      <input type="file" id="er-datei" accept=".xml,.pdf,application/xml,text/xml,application/pdf" hidden>
+      <b>Datei hierher ziehen oder klicken</b>
+      <span>.xml (XRechnung UBL/CII, ZUGFeRD-XML) oder .pdf (ZUGFeRD 2.x, Factur-X)</span>
+    </label>
+    <p><button type="button" id="er-drucken" hidden>Drucken / als PDF speichern</button></p>
+  </header>
+  <p id="er-meldung" role="status"></p>
+  <div id="er-ausgabe"></div>
+  <footer class="nicht-drucken klein">
+    <p>Plausibilitätsprüfung der Pflichtangaben und Summen, keine Prüfung gegen alle Regeln des KoSIT-Validators. Kein Ersatz für Steuerberatung.</p>
+    <p>Lokale .xml-Dateien automatisch anzeigen: unter <code>chrome://extensions</code> bei dieser Erweiterung „Zugriff auf Datei-URLs zulassen“ einschalten.</p>
+    <p>Von <a href="https://looksgoods.de/e-rechnung-viewer/" target="_blank" rel="noopener">looksgoods.de</a> · <a href="https://looksgoods.de/e-rechnung-erstellen/" target="_blank" rel="noopener">E-Rechnung kostenlos erstellen</a> · <a href="https://github.com/" id="er-quelle" target="_blank" rel="noopener">Quellcode</a></p>
+  </footer>
+</main>
+<script src="lib/xrechnung-reader.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
