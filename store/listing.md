@@ -38,14 +38,14 @@ Paket: `dist/e-rechnung-viewer-0.1.0.zip` · Store-Icon: `store/icon512.png` (12
 
 - **Website:** https://looksgoods.de/e-rechnung-viewer/
 - **Support:** Kontaktformular https://looksgoods.de/ (oder E-Mail-Adresse nach Karstens Wahl)
-- **Screenshots (1280×800):** noch zu erstellen beim Einreichen (Viewer mit Beispielrechnung, Prüfergebnis).
+- **Screenshots (1280×800):** `store/screenshots/` (09.12.2026, Testkorpus p01, p08, n01). Klick-Anleitung: `store/anleitung-einreichen.md`.
 
 ## Datenschutz-Angaben im Store
 - Einziger Zweck: E-Rechnungen lokal lesbar anzeigen und prüfen.
 - Berechtigung `storage`: übergibt eine lokal geöffnete XML-Datei kurz (Sitzungsspeicher) an die Viewer-Seite, wird sofort gelöscht.
 - Content Script auf `file:///*.xml`: erkennt, ob eine lokal geöffnete XML-Datei eine Rechnung ist. Keine Webseiten-Zugriffe.
 - Kein Remote-Code, keine Erhebung von Nutzerdaten → alle Häkchen „werden nicht erhoben“.
-- Datenschutzerklärung-URL: Abschnitt auf https://looksgoods.de/datenschutz/ ergänzen (Entwurf unten), Deploy braucht Karstens Ja.
+- Datenschutzerklärung-URL: https://looksgoods.de/datenschutz/#browser-erweiterung (live seit 09.12.2026, Abschnitt 7).
 
 ### Entwurf Abschnitt Datenschutzerklärung
 **Browser-Erweiterung „E-Rechnung Viewer“.** Die Erweiterung liest Rechnungsdateien ausschließlich lokal in Ihrem Browser. Sie überträgt keine Dateien, Inhalte oder Nutzungsdaten an uns oder Dritte und setzt keine Cookies. Sie speichert eine lokal geöffnete XML-Datei nur kurz im Sitzungsspeicher des Browsers, um sie in der Anzeigeseite zu öffnen, und löscht sie danach. Ein Klick auf einen Link zu looksgoods.de öffnet unsere Website; dort gilt diese Datenschutzerklärung.
